@@ -12,5 +12,10 @@ public class Instagram {
         
         System.out.println(publicacion_sebita.getAutor());
         System.out.println(publicacion_sebita.PublicarLike());
+
+        Publicacion publiacion_tomy = new Publicacion("10", "tomy123");
+
+        System.out.println(publiacion_tomy.getAutor());
+        System.out.println(publiacion_tomy.PublicarLike());
     }   
 }
